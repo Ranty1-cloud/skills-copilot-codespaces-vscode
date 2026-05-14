@@ -1,0 +1,19 @@
+{
+  "name": "sapphic-social-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Production-grade privacy-first LGBTQ+ dating and social discovery platform scaffold.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-architecture.mjs",
+    "test": "node scripts/validate-architecture.mjs",
+    "lint": "node scripts/validate-architecture.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
